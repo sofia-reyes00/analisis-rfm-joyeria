@@ -11,7 +11,7 @@ Identificar segmentos de clientes según su comportamiento de compra para diseñ
 ## Contexto y problema
 *Este es un caso de práctica: los datos son públicos y el problema está planteado a partir de cómo suele funcionar el sector de venta de joyería*
 
-En una joyería online, los clientes suelen comprar de forma ocasional, cuando surge una necesidad o deseo, por lo que la tienda tiene pocas oportunidades de venderle de nuevo a una misma persona. Además, como no pueden ver ni probarse la pieza antes de comprarla, la primera compra requiere confianza. Cuando un cliente no regresa, la tienda pierde posibles ingresos futuros y alguien que ya confiaba en ella, y vuelve al punto de partida: ganarse la confianza de un cliente nuevo. 
+En una joyería online, los clientes suelen comprar de forma ocasional, cuando surge una necesidad o deseo, por lo que la tienda tiene pocas oportunidades de venderle de nuevo a una misma persona. Además, como no pueden ver ni probarse la pieza antes de comprarla, la primera compra requiere confianza. Cuando un cliente no regresa, la tienda pierde posibles ingresos futuros y a alguien que ya confiaba en ella, y vuelve al punto de partida: ganarse la confianza de un cliente nuevo. 
 
 Sin una segmentación, es difícil distinguir a los clientes que generan más valor de los que tienen potencial de volver a comprar, y decidir qué estrategia conviene para cada grupo.
 
