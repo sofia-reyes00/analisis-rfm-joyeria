@@ -4,14 +4,14 @@ Identificar segmentos de clientes según su comportamiento de compra para diseñ
 
 ## Estado del proyecto
 
-🪧**En desarrollo.** 
+🪧 **En desarrollo.** 
 - **Completado:** planteamiento del problema y selección de los datos. 
 - **Siguiente paso:** exploración y limpieza.
 
 ## Contexto y problema
-*Este es un caso de práctica: los datos son públicos y problema planteado basado en cómo suele funcionar el sector de venta de joyería*
+*Este es un caso de práctica: los datos son públicos y el problema está planteado a partir de cómo suele funcionar el sector de venta de joyería*
 
-En una joyería online, los clientes suelen comprar de forma ocasional, cuando surge una necesidad o deseo, por lo que la tienda tiene pocas oportunidades de venderle de nuevo a una misma persona. Además, como no pueden ver ni probarse la pieza antes de comprarla, la primera compra requiere confianza. Cuando un cliente no regresa, la tienda pierde posibles ingresos futuros y alguien que ya confiaba en ella, regresando al punto de partida, tener que volver a ganarse la confianza de un cliente nuevo. 
+En una joyería online, los clientes suelen comprar de forma ocasional, cuando surge una necesidad o deseo, por lo que la tienda tiene pocas oportunidades de venderle de nuevo a una misma persona. Además, como no pueden ver ni probarse la pieza antes de comprarla, la primera compra requiere confianza. Cuando un cliente no regresa, la tienda pierde posibles ingresos futuros y alguien que ya confiaba en ella, y vuelve al punto de partida: ganarse la confianza de un cliente nuevo. 
 
 Sin una segmentación, es difícil distinguir a los clientes que generan más valor de los que tienen potencial de volver a comprar, y decidir qué estrategia conviene para cada grupo.
 
@@ -27,10 +27,10 @@ Sin una segmentación, es difícil distinguir a los clientes que generan más va
 1. Limpiar y preparar los datos de compras para que el análisis sea confiable.
 2. Calcular la recencia, la frecuencia y el monto de compra de cada cliente.
 3. Agrupar a los clientes en segmentos según esos tres indicadores.
-4. Presentar hallazgos en un dashborad, con recomendaciones de marketing para cada segmento.
+4. Presentar los hallazgos en un dashboard, con recomendaciones de marketing para cada segmento.
 
 ## Datos
-- **Fuentes:** [eCommerce purchase history from jewelry store](https://www.kaggle.com/datasets/mkechinov/ecommerce-purchase-history-from-jewelry-store), publicado en kaggle con datos de [REES46 Marketing Platform](https://rees46.com/)
+- **Fuente:** [eCommerce purchase history from jewelry store](https://www.kaggle.com/datasets/mkechinov/ecommerce-purchase-history-from-jewelry-store), publicado en Kaggle con datos de [REES46 Marketing Platform](https://rees46.com/)
 - **Periodo:** 1 de diciembre de 2018 a 1 de diciembre de 2021.
 - **Tamaño:** 95,911 filas y 13 columnas. El archivo original no incluye encabezados.
 - **Nivel de detalle:** cada fila es un producto comprado. Un pedido con varios productos ocupa varias filas.
@@ -63,4 +63,4 @@ Sin una segmentación, es difícil distinguir a los clientes que generan más va
 
 ## Autora
 
-**Sofía Reyes** . [LinkedIn](www.linkedin.com/in/karla-sofia-caceres-reyes)
+**Sofía Reyes** . [LinkedIn](https://www.linkedin.com/in/karla-sofia-caceres-reyes)
